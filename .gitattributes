@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.webp binary
+*.mp4 binary
+# The page is 88% stored numbers, so it would hide the real code in the language bar.
+index.html linguist-generated=true
+src/state.json linguist-generated=true

@@ -1,0 +1,118 @@
+hold_60s: clean smallest 0.918@59.96 margin 0.918@59.96 largest step 0.001 stretch 0.00%@59.97 length 5052.0 -> 5052.0 bend 0.702@60.00 (grip Infinity) hardest pull 0.0 grips 0 (not free 0) pulled 0 parts 1.00 moved since 5 s: knitting 0.3364, free yarn 0.3417 loops still knitted each second 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270 270
+
+--- progress
+hold_60s t 1 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703
+hold_60s t 2 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703
+hold_60s t 3 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703
+hold_60s t 4 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703
+hold_60s t 5 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.0000, free yarn 0.0000
+   last second: knitting 0.0000 at point 6199 (-13.6,-116.8,0.4), free 0.0000 at 6200; knitting is 0 to 6199
+hold_60s t 6 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.0000, free yarn 0.0000
+   last second: knitting 0.0000 at point 6199 (-13.6,-116.8,0.4), free 0.0000 at 6200; knitting is 0 to 6199
+hold_60s t 7 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.0000, free yarn 0.0000
+   last second: knitting 0.0000 at point 6199 (-13.6,-116.8,0.4), free 0.0000 at 6200; knitting is 0 to 6199
+hold_60s t 8 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.0000, free yarn 0.0001
+   last second: knitting 0.0000 at point 6188 (-17.0,-112.4,-0.3), free 0.0000 at 6200; knitting is 0 to 6199
+hold_60s t 9 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.0001, free yarn 0.0001
+   last second: knitting 0.0000 at point 3796 (12.4,-68.3,-4.3), free 0.0000 at 6200; knitting is 0 to 6199
+hold_60s t 10 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.0001, free yarn 0.0001
+   last second: knitting 0.0000 at point 6199 (-13.6,-116.8,0.4), free 0.0000 at 6200; knitting is 0 to 6199
+hold_60s t 11 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.0001, free yarn 0.0001
+   last second: knitting 0.0000 at point 3783 (13.3,-70.0,-4.9), free 0.0000 at 6200; knitting is 0 to 6199
+hold_60s t 12 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.0001, free yarn 0.0001
+   last second: knitting 0.0000 at point 6187 (-17.0,-112.1,0.4), free 0.0000 at 6201; knitting is 0 to 6199
+hold_60s t 13 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.0001, free yarn 0.0001
+   last second: knitting 0.0000 at point 6187 (-17.0,-112.1,0.4), free 0.0000 at 6218; knitting is 0 to 6199
+hold_60s t 14 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.0001, free yarn 0.0001
+   last second: knitting 0.0000 at point 3784 (13.7,-69.3,-5.1), free 0.0000 at 6225; knitting is 0 to 6199
+hold_60s t 15 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.0001, free yarn 0.0001
+   last second: knitting 0.0001 at point 6199 (-13.6,-116.8,0.4), free 0.0001 at 6200; knitting is 0 to 6199
+hold_60s t 16 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.0002, free yarn 0.0002
+   last second: knitting 0.0002 at point 3798 (13.5,-69.4,-3.9), free 0.0001 at 6200; knitting is 0 to 6199
+hold_60s t 17 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.0002, free yarn 0.0003
+   last second: knitting 0.0002 at point 3795 (12.1,-67.6,-4.4), free 0.0001 at 6201; knitting is 0 to 6199
+hold_60s t 18 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.0003, free yarn 0.0003
+   last second: knitting 0.0003 at point 6187 (-17.0,-112.1,0.4), free 0.0002 at 6202; knitting is 0 to 6199
+hold_60s t 19 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.0006, free yarn 0.0005
+   last second: knitting 0.0006 at point 3784 (13.7,-69.3,-5.1), free 0.0003 at 6224; knitting is 0 to 6199
+hold_60s t 20 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.0009, free yarn 0.0006
+   last second: knitting 0.0006 at point 3353 (11.5,-59.1,-4.5), free 0.0006 at 6200; knitting is 0 to 6199
+hold_60s t 21 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.0011, free yarn 0.0011
+   last second: knitting 0.0016 at point 3797 (12.9,-68.9,-4.0), free 0.0008 at 6220; knitting is 0 to 6199
+hold_60s t 22 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.0018, free yarn 0.0018
+   last second: knitting 0.0021 at point 3795 (12.1,-67.6,-4.4), free 0.0015 at 6201; knitting is 0 to 6199
+hold_60s t 23 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.0033, free yarn 0.0027
+   last second: knitting 0.0028 at point 4230 (12.3,-74.2,-4.5), free 0.0029 at 6202; knitting is 0 to 6199
+hold_60s t 24 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.0052, free yarn 0.0048
+   last second: knitting 0.0038 at point 3784 (13.7,-69.3,-5.1), free 0.0037 at 6207; knitting is 0 to 6199
+hold_60s t 25 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.0086, free yarn 0.0078
+   last second: knitting 0.0044 at point 4230 (12.3,-74.2,-4.5), free 0.0053 at 6214; knitting is 0 to 6199
+hold_60s t 26 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.0130, free yarn 0.0116
+   last second: knitting 0.0056 at point 6193 (-13.9,-112.2,-0.6), free 0.0065 at 6217; knitting is 0 to 6199
+hold_60s t 27 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.0184, free yarn 0.0172
+   last second: knitting 0.0063 at point 4231 (12.1,-75.0,-4.6), free 0.0068 at 6223; knitting is 0 to 6199
+hold_60s t 28 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.0246, free yarn 0.0231
+   last second: knitting 0.0078 at point 6168 (-13.7,-111.5,5.5), free 0.0079 at 6201; knitting is 0 to 6199
+hold_60s t 29 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.0313, free yarn 0.0289
+   last second: knitting 0.0089 at point 6199 (-13.6,-116.8,0.4), free 0.0094 at 6202; knitting is 0 to 6199
+hold_60s t 30 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.0379, free yarn 0.0364
+   last second: knitting 0.0088 at point 5966 (14.6,-109.6,-1.0), free 0.0091 at 6206; knitting is 0 to 6199
+hold_60s t 31 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.0461, free yarn 0.0446
+   last second: knitting 0.0085 at point 6193 (-13.9,-112.3,-0.6), free 0.0099 at 6213; knitting is 0 to 6199
+hold_60s t 32 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.0539, free yarn 0.0526
+   last second: knitting 0.0090 at point 6193 (-13.9,-112.3,-0.6), free 0.0104 at 6216; knitting is 0 to 6199
+hold_60s t 33 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.0615, free yarn 0.0617
+   last second: knitting 0.0087 at point 6193 (-13.9,-112.3,-0.6), free 0.0096 at 6220; knitting is 0 to 6199
+hold_60s t 34 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.0694, free yarn 0.0704
+   last second: knitting 0.0093 at point 6167 (-13.0,-111.6,6.0), free 0.0094 at 6228; knitting is 0 to 6199
+hold_60s t 35 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.0780, free yarn 0.0780
+   last second: knitting 0.0101 at point 6199 (-13.6,-116.8,0.5), free 0.0105 at 6201; knitting is 0 to 6199
+hold_60s t 36 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.0870, free yarn 0.0859
+   last second: knitting 0.0095 at point 6168 (-13.7,-111.6,5.6), free 0.0099 at 6203; knitting is 0 to 6199
+hold_60s t 37 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.0964, free yarn 0.0946
+   last second: knitting 0.0078 at point 6193 (-13.9,-112.3,-0.6), free 0.0091 at 6211; knitting is 0 to 6199
+hold_60s t 38 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.1037, free yarn 0.1021
+   last second: knitting 0.0079 at point 6193 (-13.9,-112.3,-0.6), free 0.0094 at 6215; knitting is 0 to 6199
+hold_60s t 39 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.1095, free yarn 0.1098
+   last second: knitting 0.0074 at point 6193 (-13.8,-112.3,-0.6), free 0.0085 at 6219; knitting is 0 to 6199
+hold_60s t 40 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.1153, free yarn 0.1173
+   last second: knitting 0.0080 at point 6186 (-16.7,-111.5,0.9), free 0.0079 at 6227; knitting is 0 to 6199
+hold_60s t 41 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.1224, free yarn 0.1234
+   last second: knitting 0.0090 at point 6199 (-13.5,-116.9,0.5), free 0.0094 at 6201; knitting is 0 to 6199
+hold_60s t 42 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.1310, free yarn 0.1300
+   last second: knitting 0.0080 at point 6169 (-14.1,-111.1,5.2), free 0.0086 at 6206; knitting is 0 to 6199
+hold_60s t 43 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.1386, free yarn 0.1374
+   last second: knitting 0.0080 at point 6193 (-13.8,-112.3,-0.5), free 0.0096 at 6214; knitting is 0 to 6199
+hold_60s t 44 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.1446, free yarn 0.1451
+   last second: knitting 0.0083 at point 6193 (-13.8,-112.3,-0.5), free 0.0097 at 6218; knitting is 0 to 6199
+hold_60s t 45 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.1514, free yarn 0.1538
+   last second: knitting 0.0093 at point 6186 (-16.7,-111.5,0.9), free 0.0091 at 6226; knitting is 0 to 6199
+hold_60s t 46 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.1596, free yarn 0.1612
+   last second: knitting 0.0108 at point 6199 (-13.5,-116.9,0.5), free 0.0112 at 6201; knitting is 0 to 6199
+hold_60s t 47 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.1690, free yarn 0.1691
+   last second: knitting 0.0102 at point 5980 (13.3,-106.1,-3.1), free 0.0107 at 6205; knitting is 0 to 6199
+hold_60s t 48 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.1786, free yarn 0.1785
+   last second: knitting 0.0102 at point 6193 (-13.8,-112.3,-0.5), free 0.0121 at 6214; knitting is 0 to 6199
+hold_60s t 49 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.1864, free yarn 0.1884
+   last second: knitting 0.0108 at point 6193 (-13.8,-112.3,-0.5), free 0.0127 at 6218; knitting is 0 to 6199
+hold_60s t 50 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.1966, free yarn 0.1997
+   last second: knitting 0.0121 at point 6186 (-16.7,-111.5,0.9), free 0.0118 at 6226; knitting is 0 to 6199
+hold_60s t 51 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.2073, free yarn 0.2096
+   last second: knitting 0.0140 at point 5992 (16.0,-113.5,-0.4), free 0.0146 at 6201; knitting is 0 to 6199
+hold_60s t 52 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.2183, free yarn 0.2199
+   last second: knitting 0.0139 at point 5980 (13.4,-106.1,-3.1), free 0.0142 at 6205; knitting is 0 to 6199
+hold_60s t 53 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.2311, free yarn 0.2325
+   last second: knitting 0.0136 at point 6193 (-13.8,-112.4,-0.5), free 0.0161 at 6213; knitting is 0 to 6199
+hold_60s t 54 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.2426, free yarn 0.2458
+   last second: knitting 0.0147 at point 6193 (-13.8,-112.4,-0.4), free 0.0173 at 6218; knitting is 0 to 6199
+hold_60s t 55 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.2571, free yarn 0.2614
+   last second: knitting 0.0160 at point 6186 (-16.6,-111.6,1.0), free 0.0160 at 6225; knitting is 0 to 6199
+hold_60s t 56 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.2717, free yarn 0.2752
+   last second: knitting 0.0189 at point 5992 (16.0,-113.6,-0.3), free 0.0187 at 6201; knitting is 0 to 6199
+hold_60s t 57 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.2861, free yarn 0.2885
+   last second: knitting 0.0191 at point 5979 (13.2,-105.4,-3.2), free 0.0186 at 6203; knitting is 0 to 6199
+hold_60s t 58 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.3023, free yarn 0.3048
+   last second: knitting 0.0174 at point 5980 (13.4,-106.2,-3.0), free 0.0196 at 6211; knitting is 0 to 6199
+hold_60s t 59 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.703 moved since 5 s: knitting 0.3194, free yarn 0.3215
+   last second: knitting 0.0194 at point 6193 (-13.8,-112.4,-0.4), free 0.0228 at 6215; knitting is 0 to 6199
+hold_60s t 60 loops 270 grips 0 pulled 0 min 0.918 margin 0.918 bend 0.702 moved since 5 s: knitting 0.3364, free yarn 0.3417

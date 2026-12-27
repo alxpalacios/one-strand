@@ -1,0 +1,25 @@
+seed3_to_the_right: clean smallest 0.870@10.37 margin 0.662@14.02 largest step 0.404 stretch 0.11%@16.67 length 5052.0 -> 5052.0 bend 0.644@17.47 (grip 0.80) hardest pull 12.7 grips 40 (not free 0) pulled 3890 parts 1.99 loops still knitted each second 267 264 261 256 248 234 215 193 169 148 126 104 81 58 35 12 0 0 0 0 0 0
+
+--- progress
+seed3_to_the_right t 1 loops 267 grips 1 pulled 54 min 0.893 margin 0.722 bend 0.699
+seed3_to_the_right t 2 loops 264 grips 2 pulled 108 min 0.893 margin 0.722 bend 0.699
+seed3_to_the_right t 3 loops 261 grips 2 pulled 168 min 0.893 margin 0.722 bend 0.672
+seed3_to_the_right t 4 loops 256 grips 3 pulled 224 min 0.893 margin 0.722 bend 0.672
+seed3_to_the_right t 5 loops 248 grips 4 pulled 334 min 0.893 margin 0.722 bend 0.670
+seed3_to_the_right t 6 loops 237 grips 6 pulled 533 min 0.893 margin 0.722 bend 0.665
+seed3_to_the_right t 7 loops 217 grips 9 pulled 788 min 0.893 margin 0.722 bend 0.653
+seed3_to_the_right t 8 loops 195 grips 12 pulled 1081 min 0.891 margin 0.702 bend 0.653
+seed3_to_the_right t 9 loops 172 grips 15 pulled 1377 min 0.885 margin 0.695 bend 0.649
+seed3_to_the_right t 10 loops 150 grips 18 pulled 1672 min 0.885 margin 0.680 bend 0.649
+seed3_to_the_right t 11 loops 128 grips 21 pulled 1968 min 0.870 margin 0.673 bend 0.649
+seed3_to_the_right t 12 loops 106 grips 24 pulled 2264 min 0.870 margin 0.673 bend 0.647
+seed3_to_the_right t 13 loops 83 grips 27 pulled 2560 min 0.870 margin 0.673 bend 0.647
+seed3_to_the_right t 14 loops 63 grips 30 pulled 2857 min 0.870 margin 0.673 bend 0.647
+seed3_to_the_right t 15 loops 39 grips 33 pulled 3153 min 0.870 margin 0.662 bend 0.647
+seed3_to_the_right t 16 loops 15 grips 36 pulled 3449 min 0.870 margin 0.662 bend 0.647
+seed3_to_the_right t 17 loops 2 grips 39 pulled 3745 min 0.870 margin 0.662 bend 0.647
+seed3_to_the_right t 18 loops 2 grips 40 pulled 3890 min 0.870 margin 0.662 bend 0.644
+seed3_to_the_right t 19 loops 2 grips 40 pulled 3890 min 0.870 margin 0.662 bend 0.644
+seed3_to_the_right t 20 loops 2 grips 40 pulled 3890 min 0.870 margin 0.662 bend 0.644
+seed3_to_the_right t 21 loops 2 grips 40 pulled 3890 min 0.870 margin 0.662 bend 0.644
+seed3_to_the_right t 22 loops 2 grips 40 pulled 3890 min 0.870 margin 0.662 bend 0.644

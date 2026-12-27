@@ -1,0 +1,25 @@
+seed4_to_the_front: clean smallest 0.872@11.92 margin 0.649@4.75 largest step 0.318 stretch 0.24%@14.12 length 5052.0 -> 5052.0 bend 0.649@15.09 (grip 0.70) hardest pull 11.2 grips 43 (not free 0) pulled 3849 parts 1.82 loops still knitted each second 267 263 260 256 249 235 215 194 172 152 128 108 86 63 41 20 0 0 0 0 0 0
+
+--- progress
+seed4_to_the_front t 1 loops 267 grips 1 pulled 54 min 0.900 margin 0.721 bend 0.700
+seed4_to_the_front t 2 loops 263 grips 2 pulled 108 min 0.892 margin 0.697 bend 0.677
+seed4_to_the_front t 3 loops 260 grips 2 pulled 168 min 0.877 margin 0.697 bend 0.664
+seed4_to_the_front t 4 loops 256 grips 3 pulled 224 min 0.877 margin 0.672 bend 0.664
+seed4_to_the_front t 5 loops 249 grips 4 pulled 336 min 0.877 margin 0.649 bend 0.664
+seed4_to_the_front t 6 loops 235 grips 6 pulled 540 min 0.877 margin 0.649 bend 0.664
+seed4_to_the_front t 7 loops 215 grips 9 pulled 797 min 0.877 margin 0.649 bend 0.663
+seed4_to_the_front t 8 loops 194 grips 12 pulled 1083 min 0.877 margin 0.649 bend 0.660
+seed4_to_the_front t 9 loops 172 grips 15 pulled 1356 min 0.877 margin 0.649 bend 0.660
+seed4_to_the_front t 10 loops 154 grips 19 pulled 1629 min 0.877 margin 0.649 bend 0.657
+seed4_to_the_front t 11 loops 132 grips 22 pulled 1919 min 0.872 margin 0.649 bend 0.657
+seed4_to_the_front t 12 loops 111 grips 25 pulled 2215 min 0.872 margin 0.649 bend 0.657
+seed4_to_the_front t 13 loops 88 grips 28 pulled 2511 min 0.872 margin 0.649 bend 0.657
+seed4_to_the_front t 14 loops 64 grips 31 pulled 2782 min 0.872 margin 0.649 bend 0.657
+seed4_to_the_front t 15 loops 42 grips 35 pulled 3048 min 0.872 margin 0.649 bend 0.657
+seed4_to_the_front t 16 loops 21 grips 38 pulled 3338 min 0.872 margin 0.649 bend 0.649
+seed4_to_the_front t 17 loops 1 grips 41 pulled 3634 min 0.872 margin 0.649 bend 0.649
+seed4_to_the_front t 18 loops 4 grips 43 pulled 3849 min 0.872 margin 0.649 bend 0.649
+seed4_to_the_front t 19 loops 4 grips 43 pulled 3849 min 0.872 margin 0.649 bend 0.649
+seed4_to_the_front t 20 loops 4 grips 43 pulled 3849 min 0.872 margin 0.649 bend 0.649
+seed4_to_the_front t 21 loops 4 grips 43 pulled 3849 min 0.872 margin 0.649 bend 0.649
+seed4_to_the_front t 22 loops 4 grips 43 pulled 3849 min 0.872 margin 0.649 bend 0.649

@@ -1,0 +1,25 @@
+seed2_pace1.1: clean smallest 0.843@15.96 margin 0.629@15.55 largest step 0.348 stretch 1.00%@15.80 length 5052.0 -> 5052.0 bend 0.450@14.39 (grip 0.26) hardest pull 14.8 grips 40 (not free 0) pulled 3839 parts 2.02 loops still knitted each second 266 263 259 254 245 231 209 186 162 137 113 90 66 39 16 0 0 0 0 0 0 0
+
+--- progress
+seed2_pace1.1 t 1 loops 266 grips 1 pulled 60 min 0.910 margin 0.698 bend 0.698
+seed2_pace1.1 t 2 loops 263 grips 2 pulled 118 min 0.910 margin 0.698 bend 0.679
+seed2_pace1.1 t 3 loops 259 grips 2 pulled 184 min 0.910 margin 0.698 bend 0.673
+seed2_pace1.1 t 4 loops 254 grips 3 pulled 247 min 0.910 margin 0.698 bend 0.673
+seed2_pace1.1 t 5 loops 245 grips 4 pulled 372 min 0.910 margin 0.698 bend 0.669
+seed2_pace1.1 t 6 loops 231 grips 6 pulled 572 min 0.903 margin 0.698 bend 0.665
+seed2_pace1.1 t 7 loops 209 grips 9 pulled 869 min 0.891 margin 0.698 bend 0.653
+seed2_pace1.1 t 8 loops 186 grips 13 pulled 1154 min 0.882 margin 0.678 bend 0.653
+seed2_pace1.1 t 9 loops 162 grips 16 pulled 1471 min 0.859 margin 0.661 bend 0.652
+seed2_pace1.1 t 10 loops 137 grips 19 pulled 1796 min 0.859 margin 0.654 bend 0.652
+seed2_pace1.1 t 11 loops 114 grips 22 pulled 2099 min 0.859 margin 0.654 bend 0.652
+seed2_pace1.1 t 12 loops 91 grips 26 pulled 2384 min 0.859 margin 0.654 bend 0.652
+seed2_pace1.1 t 13 loops 67 grips 29 pulled 2704 min 0.859 margin 0.654 bend 0.628
+seed2_pace1.1 t 14 loops 41 grips 32 pulled 3029 min 0.859 margin 0.654 bend 0.542
+seed2_pace1.1 t 15 loops 18 grips 35 pulled 3337 min 0.859 margin 0.654 bend 0.450
+seed2_pace1.1 t 16 loops 2 grips 38 pulled 3638 min 0.843 margin 0.629 bend 0.450
+seed2_pace1.1 t 17 loops 2 grips 40 pulled 3839 min 0.843 margin 0.629 bend 0.450
+seed2_pace1.1 t 18 loops 2 grips 40 pulled 3839 min 0.843 margin 0.629 bend 0.450
+seed2_pace1.1 t 19 loops 2 grips 40 pulled 3839 min 0.843 margin 0.629 bend 0.450
+seed2_pace1.1 t 20 loops 2 grips 40 pulled 3839 min 0.843 margin 0.629 bend 0.450
+seed2_pace1.1 t 21 loops 2 grips 40 pulled 3839 min 0.843 margin 0.629 bend 0.450
+seed2_pace1.1 t 22 loops 2 grips 40 pulled 3839 min 0.843 margin 0.629 bend 0.450

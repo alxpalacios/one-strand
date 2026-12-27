@@ -1,0 +1,25 @@
+seed6_rough_hand: clean smallest 0.558@9.91 margin 0.542@9.91 largest step 0.335 stretch 1.15%@9.91 length 5052.0 -> 5052.0 bend 0.484@15.71 (grip 0.27) hardest pull 10.5 grips 40 (not free 0) pulled 3887 parts 2.00 loops still knitted each second 266 263 259 255 247 232 212 189 166 144 119 97 74 50 26 2 0 0 0 0 0 0
+
+--- progress
+seed6_rough_hand t 1 loops 266 grips 1 pulled 57 min 0.896 margin 0.698 bend 0.699
+seed6_rough_hand t 2 loops 263 grips 2 pulled 113 min 0.896 margin 0.698 bend 0.679
+seed6_rough_hand t 3 loops 259 grips 2 pulled 176 min 0.896 margin 0.698 bend 0.672
+seed6_rough_hand t 4 loops 255 grips 3 pulled 236 min 0.896 margin 0.698 bend 0.672
+seed6_rough_hand t 5 loops 247 grips 4 pulled 355 min 0.896 margin 0.698 bend 0.669
+seed6_rough_hand t 6 loops 232 grips 6 pulled 568 min 0.896 margin 0.698 bend 0.669
+seed6_rough_hand t 7 loops 212 grips 9 pulled 838 min 0.889 margin 0.698 bend 0.658
+seed6_rough_hand t 8 loops 189 grips 12 pulled 1144 min 0.886 margin 0.669 bend 0.653
+seed6_rough_hand t 9 loops 166 grips 15 pulled 1429 min 0.886 margin 0.667 bend 0.653
+seed6_rough_hand t 10 loops 145 grips 19 pulled 1710 min 0.558 margin 0.542 bend 0.495
+seed6_rough_hand t 11 loops 121 grips 22 pulled 2015 min 0.558 margin 0.542 bend 0.495
+seed6_rough_hand t 12 loops 98 grips 25 pulled 2325 min 0.558 margin 0.542 bend 0.495
+seed6_rough_hand t 13 loops 75 grips 28 pulled 2636 min 0.558 margin 0.542 bend 0.495
+seed6_rough_hand t 14 loops 51 grips 31 pulled 2946 min 0.558 margin 0.542 bend 0.495
+seed6_rough_hand t 15 loops 28 grips 34 pulled 3254 min 0.558 margin 0.542 bend 0.495
+seed6_rough_hand t 16 loops 4 grips 37 pulled 3567 min 0.558 margin 0.542 bend 0.484
+seed6_rough_hand t 17 loops 2 grips 40 pulled 3877 min 0.558 margin 0.542 bend 0.484
+seed6_rough_hand t 18 loops 2 grips 40 pulled 3887 min 0.558 margin 0.542 bend 0.484
+seed6_rough_hand t 19 loops 2 grips 40 pulled 3887 min 0.558 margin 0.542 bend 0.484
+seed6_rough_hand t 20 loops 2 grips 40 pulled 3887 min 0.558 margin 0.542 bend 0.484
+seed6_rough_hand t 21 loops 2 grips 40 pulled 3887 min 0.558 margin 0.542 bend 0.484
+seed6_rough_hand t 22 loops 2 grips 40 pulled 3887 min 0.558 margin 0.542 bend 0.484

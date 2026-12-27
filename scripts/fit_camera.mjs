@@ -1,0 +1,44 @@
+// Fits the film's camera to a solved motion: node fit_camera.mjs <state.json> <motion folder> [write]
+// It reads where the work is (loops left, the opening loop, the lower edge, when the end leaves the needle), smooths that, and writes plain clock keys into
+// src/film.js. In the page the camera still follows the clock only and never looks at the strand; this is the cameraman walking the shot once beforehand.
+import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url'; const here = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'src');
+const { knittedPart } = new Function(fs.readFileSync(path.join(here, 'measure.js'), 'utf8') + '\nreturn { knittedPart };')(), [,, st, dir, write] = process.argv, s = JSON.parse(fs.readFileSync(st)), n = s.n, FPS = 30, STEP = 3;
+const T = []; let off = 0; for (const f of fs.readdirSync(dir).filter(f => /^f\d+\.bin$/.test(f)).sort()) { const k = +f.slice(1, 5); if (k % STEP && !(T.length && T[T.length - 1].c < 12 && !off)) continue;
+  const fd = fs.openSync(path.join(dir, f), 'r'), b = Buffer.alloc(12 * n); fs.readSync(fd, b, 0, 12 * n, 0); fs.closeSync(fd); const x = new Float32Array(b.buffer, b.byteOffset, 3 * n), [a, e, c] = off ? [0, -1, 0] : knittedPart({ x, n }, s.ranges, s.cols, s.rows);
+  let hi = -1e9; for (let i = 0; i < n; i++) hi = Math.max(hi, x[3 * i + 1]); if (!off && hi < -4) off = k / FPS; T.push({ t: k / FPS, c, w: e >= 0 ? [x[3 * e], x[3 * e + 1], x[3 * e + 2]] : null }); }
+if (!off) throw new Error('the end never leaves the needle in this motion');
+const smooth = (t, sig, pick) => { let a = 0, b = 0; for (const q of T) { const v = pick(q); if (v === null) continue; const g = Math.exp(-(((q.t - t) / sig) ** 2) / 2); a += g * v; b += g; } return a / b; };
+const loops = t => smooth(t, 0.25, q => q.c), edge = t => -8 - 0.39 * loops(t), when = c => { let t = 0; while (loops(t) > c && t < off) t += 0.02; return t; }; // edge: the lower edge of what still hangs, from the loops left
+const row = t => smooth(t, 0.7, q => q.w && q.w[1]), wx = t => smooth(t, 0.45, q => q.w && q.w[0]), wz = t => smooth(t, 0.8, q => q.w && q.w[2]);
+const r1 = v => Math.round(10 * v) / 10, src = fs.readFileSync(path.join(here, 'film.js'), 'utf8'), FILM = new Function(src + '\nreturn FILM;')();
+const slow = Math.min(when(loops(0) - 13), 4.4), N = Math.max(2, Math.round(slow / 1.1)), tw = slow + 2.3, ew = edge(tw), end = Math.ceil(2 * (off + 3.8)) / 2;
+// What differs between the two shapes of picture: how high the framings are (in yarn thicknesses), how closely the opening follows the work
+const SHAPE = { wide: { a: 16 / 9, open: [19.5, 21], follow: 0.62, back: 50, whole: 0, mid: [66, 52, 49, 58], last: 68, pile: [62, 47] }, tall: { a: 0.8, open: [26, 28], follow: 0.75, back: 60, whole: 128, mid: [74, 60, 58, 88], last: 112, pile: [84, 72] } };
+function shot(q, fall) { const keys = [], key = (t, at, high, fov, from, sharp, shutter) => { const D = high / 2 / Math.tan(fov / 2), l = Math.hypot(...from); keys.push([Math.round(100 * t) / 100, at.map((v, i) => r1(v + from[i] / l * D)), at.map(r1), fov, sharp, shutter]); }, S1 = 0.35, S2 = 0.18; // the shutter: shorter while the loose end whips
+  // 1. the opening: the loop that lets go stays in the middle. The camera drifts along with the work, more calmly than it
+  for (let i = 0; i <= N; i++) { const t = slow * i / N; key(t, [q.follow * wx(t), row(t) + 0.5, 0], q.open[0] + (q.open[1] - q.open[0]) * i / N, 0.46, [-0.04 + 0.05 * i / N, 0.03, 1], r1(wz(t) + 1.2), S1); }
+  // 2. back, until the whole scarf and its needle are in view
+  { const t = slow + 1.05, h = q.back; key(t, [0.5, edge(t) - 0.26 * h + h / 2, 0], h, 0.48, [0.02, 0.01, 1], 4, S1); }
+  key(tw, [1, (8 + ew - 10) / 2, 0], Math.max(q.whole, 8 - ew + 10), 0.50, [0.04, 0, 1], 3, S1);
+  // 3. slowly closer along the edge that opens, until the last rows bring the needle back into view
+  [165, 115, 70, 32].forEach((c, i) => { const t = when(c), high = q.mid[i]; if (t > tw + 0.9 && t < off - 1.4) key(t, [0, q.a < 1 ? Math.min(edge(t) + 0.20 * high, -0.17 * high) : edge(t) + 0.20 * high, 0], high, 0.50, [0.05, 0.03, 1], 3, S1); });
+  // 4. the last loops, the end slips off the needle, and one move down with it
+  const [y0, h0, t1, y1, h1, t2] = fall; key(off - 0.75, [0, q.last === 68 ? -21 : -26, 0], q.last, 0.50, [0.05, 0.05, 1], 3, 0.28); key(off - 0.06, [1, y0, 6], h0, 0.50, [0.05, 0.07, 1], 2, S2); key(off + t1, [1, y1, 14], h1, 0.50, [0.07, 0.24, 1], 0, S2);
+  // 5. the pile, a little closer until the end
+  key(off + t2, [2, -239, 20], q.pile[0], 0.45, [0.26, 0.52, 1], 3, S2); key(end, [2, -247.5, 21], q.pile[1], 0.41, [0.37, 0.58, 1], 4, 0.3); return keys; }
+// The way down: try many, keep the calmest one that has the end of the yarn in every picture, the needle in view when the end leaves it, and the pile in view before the end lands on it
+const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2], sub = (a, b) => a.map((v, i) => v - b[i]), nrm = a => { const l = Math.hypot(...a); return a.map(v => v / l); }, crs = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
+const F = []; for (let k = Math.round(off * FPS) - 22; k <= Math.round(off * FPS) + 14; k++) { const b = fs.readFileSync(path.join(dir, `f${String(k).padStart(4, '0')}.bin`)); F.push({ k, x: new Float32Array(b.buffer.slice(b.byteOffset, b.byteOffset + 12 * n)) }); }
+const land = F.find(f => f.x[1] < s.ground + 25)?.k ?? F[F.length - 1].k; // the picture in which the very end comes down on the pile
+function way(name, fall) { const a = SHAPE[name].a; FILM.shapes[name].splice(0, 1e9, ...shot(SHAPE[name], fall)); FILM.use(a); let zoom = 0, out = 0, prev = null, v = 0, jump = 0, before = 0, pile = 0, needle = 0;
+  for (const f of F) { const c = FILM.camera(f.k / FPS), Z = nrm(sub(c.eye, c.at)), X = nrm(crs([0, 1, 0], Z)), U = crs(Z, X), th = Math.tan(c.fov / 2), P = p => { const d = sub(p, c.eye), w = -dot(d, Z); return [dot(d, X) / (w * th * a), dot(d, U) / (w * th)]; }, at = i => P([f.x[3 * i], f.x[3 * i + 1], f.x[3 * i + 2]]);
+    const e = at(0), o = Math.max(Math.abs(e[0]), Math.abs(e[1])); if (f.k <= land && o > 0.9) out += o - 0.9; if (f.k === Math.round(off * FPS)) needle = P([0, 0, 0])[1];
+    if (f.k === land - 2) { let q = 0, m = 0; for (let i = 0; i < n; i += 9) { if (f.x[3 * i + 1] > s.ground + 30) continue; m++; const p = at(i); if (Math.abs(p[0]) < 0.97 && Math.abs(p[1]) < 0.97) q++; } pile = q / m; }
+    const y = [c.at[1], Math.log(Math.hypot(...sub(c.eye, c.at)) * th)]; if (prev) { const s1 = (prev[0] - y[0]) / (2 * Math.exp(y[1])); v = Math.max(v, Math.abs(s1)); jump = Math.max(jump, Math.abs(s1 - before)); before = s1; zoom = Math.max(zoom, Math.abs(prev[1] - y[1])); } prev = y; }
+  return { cost: 40 * out + 30 * Math.max(0, 0.75 - pile) + 40 * Math.max(0, needle - 0.94) + 6 * v + 6 * jump + 5 * zoom + (name === 'wide' ? 2.2 : 1) * (0.8 * Math.log(fall[1] / 100) + 0.8 * Math.log(fall[4] / 100)), zoom, out, pile, needle, v, jump, fall }; }
+const LISTS = [[0.30, 0.34, 0.38, 0.42, 0.46], null, [0.14, 0.18, 0.22, 0.26, 0.30, 0.34, 0.40], [-150, -160, -170, -180, -190, -200, -210], [90, 100, 110, 120, 130, 145, 160, 180], [0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.15]];
+for (const name of ['wide', 'tall']) { const L = LISTS.map(l => l || (name === 'wide' ? [100, 110, 122, 135, 150, 170] : [120, 135, 150, 165, 185, 205])), run = v => way(name, [-Math.round(v[0] * v[1]), ...v.slice(1)]); let best = null;
+  for (let start = 0; start < 8; start++) { let v = L.map((l, i) => l[(start * (2 * i + 1) + i) % l.length]), c = run(v); for (let again = true; again;) { again = false; for (let i = 0; i < 6; i++) for (const q of L[i]) { const w = v.slice(); w[i] = q; const e = run(w); if (e.cost < c.cost - 1e-9) { c = e; v = w; again = true; } } } if (!best || c.cost < best.cost) best = c; }
+  way(name, best.fall); console.log(name, JSON.stringify(best, (k, v) => typeof v === 'number' ? +v.toFixed(3) : v), 'lands in picture', land); FILM.shapes[name].forEach(k => console.log('  ' + JSON.stringify(k), k[0] < off ? 'loops ' + loops(k[0]).toFixed(0) : '')); }
+console.log(`the end leaves the needle at ${off.toFixed(2)} s, film ${end} s, ${Math.round(end * FPS)} frames; in the first ${slow.toFixed(1)} s ${((loops(0) - loops(slow)) / slow).toFixed(1)} loops a second`);
+if (write) { const i = src.indexOf('  const shapes = {'), j = src.indexOf('  };', i), rows = name => `    ${name}: [\n` + FILM.shapes[name].map(k => '      ' + JSON.stringify(k).replace(/,/g, ', ') + ',\n').join('') + '    ],\n'; fs.writeFileSync(path.join(here, 'src', 'film.js'), src.slice(0, i) + '  const shapes = {\n' + rows('wide') + rows('tall') + src.slice(j).replace(/length: [\d.]+,/, `length: ${end},`)); console.log('written to src/film.js'); }

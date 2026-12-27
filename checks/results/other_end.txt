@@ -1,0 +1,11 @@
+other_end: clean smallest 0.842@0.22 margin 0.765@1.53 largest step 0.208 stretch 0.16%@7.35 length 5052.0 -> 5052.0 bend 0.605@6.82 (grip 0.27) hardest pull 12.0 grips 3 (not free 0) pulled 1082 parts 2.12 loops still knitted each second 269 260 251 236 225 215 209 200
+
+--- progress
+other_end t 1 loops 269 grips 2 pulled 50 min 0.842 margin 0.829 bend 0.674
+other_end t 2 loops 260 grips 2 pulled 200 min 0.842 margin 0.765 bend 0.674
+other_end t 3 loops 251 grips 2 pulled 350 min 0.842 margin 0.765 bend 0.671
+other_end t 4 loops 236 grips 2 pulled 500 min 0.842 margin 0.765 bend 0.670
+other_end t 5 loops 225 grips 2 pulled 650 min 0.842 margin 0.765 bend 0.670
+other_end t 6 loops 215 grips 2 pulled 800 min 0.842 margin 0.765 bend 0.668
+other_end t 7 loops 209 grips 3 pulled 932 min 0.842 margin 0.765 bend 0.605
+other_end t 8 loops 200 grips 3 pulled 1082 min 0.842 margin 0.765 bend 0.605

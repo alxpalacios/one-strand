@@ -1,0 +1,7 @@
+no_contact: contact off smallest 0.000@2.01 margin -0.258@0.66 largest step 0.313 stretch 0.21%@0.05 length 5052.0 -> 5052.0 bend 0.648@1.34 (grip 0.39) hardest pull 4.6 grips 1 (not free 0) pulled 96 parts 2.00 loops still knitted each second 0 0 0 0
+
+--- progress
+no_contact t 1 loops 47 grips 1 pulled 54 min 0.000 margin -0.258 bend 0.660
+no_contact t 2 loops 51 grips 1 pulled 96 min 0.000 margin -0.258 bend 0.648
+no_contact t 3 loops 51 grips 1 pulled 96 min 0.000 margin -0.258 bend 0.648
+no_contact t 4 loops 51 grips 1 pulled 96 min 0.000 margin -0.258 bend 0.648

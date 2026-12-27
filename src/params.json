@@ -1,0 +1,1 @@
+{"bend": 529200, "twist": 0.7, "twistDamp": 100, "gravity": 2450, "drag": 6, "mu": 0.35, "muRod": 0.25, "muTable": 0.4, "near": 1.5, "skin": 0.6, "soft": 0.5, "give": 0, "iters": 2, "bendDamp": 0, "recover": 0.1, "softMax": 0.15, "maxForce": 1.0, "maxMove": 0.3, "maxParts": 8, "strength": 12, "minBend": 0.68, "keepSpot": 0.05}

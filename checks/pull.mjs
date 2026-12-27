@@ -1,0 +1,26 @@
+// A whole pull, in node. node checks/pull.mjs <state> <label> <seconds> [options as JSON]
+//   end: "last" | "first" | "none"    hand: {...} changes to the hand's plan, pace: 1.1 its speed    params: {...} changes to the solver's numbers
+//   release: seconds at which the hand lets go for good    contact: 0    rest: seconds at which "drift since" starts    dir: folder for shapes, twice a second    save: file for the state at the end (at rest only)    shape: file for places and twist at the end
+import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url'; const here = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'src');
+const src = ['solver.js', 'hand.js', 'measure.js'].map(f => fs.readFileSync(path.join(here, f), 'utf8')).join('\n'), T = new Function(src + '\nreturn { Yarn, Hand, HAND, HAND_OTHER_END, loopsInPlace, knittedPart };')();
+const params = JSON.parse(fs.readFileSync(path.join(here, 'params.json'))), [,, st, label = 'film', secs = '20', opt = '{}'] = process.argv, o = { end: 'last', pace: 1, ...JSON.parse(opt) };
+const s = JSON.parse(fs.readFileSync(st)), Y = T.Yarn(s.n, s.h, { ...params, ...o.params }), dt = 1 / 1440; Y.load(s); Y.rod = s.rod; Y.groundY = s.ground; if (o.contact === 0) Y.contact = false;
+const base = o.end === 'first' ? T.HAND_OTHER_END : T.HAND, hand = T.Hand(Y, { ...base, ...o.hand, speed: t => o.pace * base.speed(t) }, Y.P.strength), t0 = Date.now(); if (o.end === 'none') hand.stop();
+let bad = '', notFree = 0, before = null, mark = null, end = 0; const rows = [], loops = () => T.loopsInPlace(Y, s.ranges, s.cols, s.rows);
+hand.onGrip = held => { const [a, b] = T.knittedPart(Y, s.ranges, s.cols, s.rows); if (held.some(i => i >= a && i <= b)) notFree++; };
+const far = (a, b) => { let m = 0; for (let i = a; i < b; i++) m = Math.max(m, Math.hypot(Y.x[3 * i] - mark[3 * i], Y.x[3 * i + 1] - mark[3 * i + 1], Y.x[3 * i + 2] - mark[3 * i + 2])); return m.toFixed(4); };
+const N = Math.round(+secs * 1440), path_ = []; // path_: where the hand is, 120 times a second, to test whether it is in the picture
+for (let k = 1; k <= N; k++) {
+  if (o.release && k === Math.round(o.release * 1440)) hand.stop();
+  hand.move(dt); Y.step(dt); if (o.dir && k % 12 === 0) { const g = hand.holding(), i = 3 * g[g.length >> 1]; if (g.length) path_.push([+(k * dt).toFixed(4), +Y.x[i].toFixed(2), +Y.x[i + 1].toFixed(2), +Y.x[i + 2].toFixed(2)]); } hand.after();
+  if (Y.contact && (Y.stats.minMargin <= 0 || Y.stats.broken)) { bad = 'CROSSED at ' + (k * dt).toFixed(3); break; }
+  if (o.rest && k === Math.round(o.rest * 1440)) { mark = Y.x.slice(); end = T.knittedPart(Y, s.ranges, s.cols, s.rows)[1]; }
+  if (o.rest && mark && k % 1440 === 0) { if (before) { let m = [0, 0], w = [0, 0]; for (let i = 0; i < s.n; i++) { const d = Math.hypot(Y.x[3 * i] - before[3 * i], Y.x[3 * i + 1] - before[3 * i + 1], Y.x[3 * i + 2] - before[3 * i + 2]), z = i > end ? 1 : 0; if (d > m[z]) { m[z] = d; w[z] = i; } } console.error(`   last second: knitting ${m[0].toFixed(4)} at point ${w[0]} (${[0, 1, 2].map(c => Y.x[3 * w[0] + c].toFixed(1))}), free ${m[1].toFixed(4)} at ${w[1]}; knitting is 0 to ${end}`); } before = Y.x.slice(); }
+  if (k % 1440 === 0) { const L = loops(); rows.push(T.knittedPart(Y, s.ranges, s.cols, s.rows)[2]); console.error(label, 't', k / 1440, 'loops', L, 'grips', hand.grips, 'pulled', hand.travelled | 0, 'min', Y.stats.minDist.toFixed(3), 'margin', Y.stats.minMargin.toFixed(3), 'bend', Y.stats.minBend.toFixed(3), mark ? `moved since ${o.rest} s: knitting ${far(0, end + 1)}, free yarn ${far(end + 1, s.n)}` : '', 'wall', ((Date.now() - t0) / 1000).toFixed(0)); }
+  if (o.dir && k % 720 === 0) fs.writeFileSync(path.join(o.dir, `f${String(k / 720).padStart(3, '0')}.json`), JSON.stringify({ n: s.n, h: s.h, x: Array.from(Y.x), rod: s.rod }));
+}
+if (o.shape) fs.writeFileSync(o.shape, JSON.stringify({ n: s.n, h: s.h, x: Array.from(Y.x), m1: Array.from(Y.m1), rod: s.rod, ground: s.ground })); // for pictures: works at any moment
+if (o.save) fs.writeFileSync(o.save, JSON.stringify({ ...Y.save(), ranges: s.ranges, cols: s.cols, rows: s.rows, rod: s.rod, ground: s.ground }));
+if (o.dir) fs.writeFileSync(path.join(o.dir, 'hand.json'), JSON.stringify(path_));
+let len = 0; for (let e = 0; e < s.n - 1; e++) len += Math.hypot(Y.x[3 * e + 3] - Y.x[3 * e], Y.x[3 * e + 4] - Y.x[3 * e + 1], Y.x[3 * e + 5] - Y.x[3 * e + 2]);
+const S = Y.stats; console.log(`${label}: ${bad || (Y.contact ? 'clean' : 'contact off')} smallest ${S.minDist.toFixed(3)}@${S.minDistT.toFixed(2)} margin ${S.minMargin.toFixed(3)}@${(S.minMarginT || 0).toFixed(2)} largest step ${S.maxMove.toFixed(3)} stretch ${(100 * S.maxStretch).toFixed(2)}%@${S.maxStretchT.toFixed(2)} length ${((s.n - 1) * s.h).toFixed(1)} -> ${len.toFixed(1)} bend ${S.minBend.toFixed(3)}@${S.minBendT.toFixed(2)} (grip ${S.minBendGrip.toFixed(2)}) hardest pull ${hand.most.toFixed(1)} grips ${hand.grips} (not free ${notFree}) pulled ${hand.travelled | 0} parts ${(Y.parts / Y.steps).toFixed(2)}${mark ? ` moved since ${o.rest} s: knitting ${far(0, end + 1)}, free yarn ${far(end + 1, s.n)}` : ''} loops still knitted each second ${rows.join(' ')} wall ${((Date.now() - t0) / 1000).toFixed(0)}s`);

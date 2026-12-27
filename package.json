@@ -1,0 +1,16 @@
+{
+  "name": "one-strand",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A knitted scarf simulated as one strand of yarn, and the film of it coming apart.",
+  "scripts": {
+    "pack": "node scripts/pack.mjs",
+    "check:try": "node checks/all.mjs try",
+    "check": "node checks/all.mjs",
+    "check:outside": "node checks/verify.mjs 22.05 pull=last"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.2"
+  }
+}
