@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
+  "license": "MIT",
   "description": "A knitted scarf simulated as one strand of yarn, and the film of it coming apart.",
   "scripts": {
     "pack": "node scripts/pack.mjs",

@@ -38,3 +38,7 @@ To run the checks you need [Node](https://nodejs.org) 22 or newer:
 node checks/all.mjs try      # a quick look
 node checks/all.mjs          # everything, slow
 ```
+
+## License
+
+[MIT](LICENSE)
